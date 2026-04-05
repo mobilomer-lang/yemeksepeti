@@ -1,0 +1,7 @@
+{
+  "name": "github: Yegitsin",
+  "description": "Modern, mobile-first food ordering platform with real-time tracking and multi-role support.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
